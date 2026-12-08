@@ -1,0 +1,16 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple amber headlamp glyph. -->
+    <path
+        android:fillColor="#FF9800"
+        android:pathData="M54,54m-42,0a42,42 0,1 1,84 0a42,42 0,1 1,-84 0" />
+    <path
+        android:fillColor="#3E2723"
+        android:pathData="M38,38h32l-5,20h-22z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M41,44h26v4h-26z" />
+</vector>

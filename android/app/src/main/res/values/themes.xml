@@ -1,0 +1,7 @@
+<resources>
+    <!-- Compose draws the UI itself; this theme only needs to provide a
+         NoActionBar window before the first composable renders. -->
+    <style name="Theme.AudiLed" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+    </style>
+</resources>
