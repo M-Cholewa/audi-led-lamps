@@ -4,7 +4,8 @@
 
 **Demo — flowing turn signal:**
 
-<video src="img/VID_20261209_202752212.mp4" controls preload="metadata" width="100%"></video>
+
+https://github.com/user-attachments/assets/1e7a01db-1319-4ee9-a303-01ac504b640a
 
 **Goal:** replace the factory indicator light bar in an Audi A5 with a **WS2814 RGBW 12 V LED strip** driven by **two Seeed XIAO ESP32-C6** boards — white daytime running light by default and a flowing amber turn-signal animation triggered by the car's indicator signal.
 
@@ -20,9 +21,11 @@ From the app you connect to each lamp and can either **update the firmware** (OT
 
 ## Hardware
 
-![LED strip](img/IMG_20261209_195638305.jpg)
-
 ![Controller](img/IMG_20261209_202626439.jpg)
+
+![Enclosure — Fusion 360 render](img/render.png)
+
+![LED strip](img/IMG_20261209_195638305.jpg)
 
 ![Installation](img/IMG_20261209_205545150.jpg)
 
